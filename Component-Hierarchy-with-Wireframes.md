@@ -14,9 +14,10 @@
 ![](https://s15.postimg.cc/pabith30p/Lootrify_Login.jpg?dl=1)
 
 
-
 ## NavBar (logged in) - 
 * Components:
   * Logo and Application Name on top left (clicking this will take user back to user dashboard)
   * User name on top right
     * clicking this will open a dropdown menu (your account, create a group, calculators, log out)
+
+### more to come!
