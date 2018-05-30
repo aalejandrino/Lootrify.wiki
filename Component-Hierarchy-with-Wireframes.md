@@ -11,7 +11,7 @@
   * Logo and Application Name on top left (clicking this will take user back to login page)
   * Sign in and Sign Up buttons on top right
 
-
+![](https://postimg.cc/image/r24hodmdj/)
 
 
 
