@@ -6,4 +6,6 @@
 * Bonus: Groups
 * Bonus: Fake “checkout”
 
+[Home](https://github.com/AdoboFrenzy/Lootrify/wiki)
+
 
