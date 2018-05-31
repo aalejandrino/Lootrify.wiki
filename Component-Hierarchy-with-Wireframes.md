@@ -19,7 +19,8 @@
 ## NavBar (logged in) - 
 * Components:
   * Logo and Application Name on top left (clicking this will take user back to user dashboard)
+  * User Dashboard on the left sidebar
+    * shows recent activity, all expenses, groups, friends.
   * User name on top right
     * clicking this will open a dropdown menu (your account, create a group, calculators, log out)
 
-### more to come!
