@@ -2,17 +2,23 @@
       1: {
         id: 1,
         username: "AdoboFrenzy",
+        email: alejandrino.alfred@gmail.com,
+        phone: (123) 456-7890,
         imgUrl: "http://default.jpg" (new users start with a default imgUrl or profile picture)
       },
       2: {
         id: 2,
         username: "DarkMagician",
-        imgUrl: "https://default.jpg"
+        email: magicwins@yugioh.com,
+        phone: (321) 654-0987,
+        imgUrl: "https://yugiohmagician.jpg" (users can choose another profile picture to upload after sign up)
       },
       3: {
         id: 3,
         username: "MisterMoneyBags",
-        imgUrl: "https://default.jpg"
+        email: uncle.sam@monopoly.com,
+        phone: (777) 777-7777,
+        imgUrl: "https://parkplace.jpg"
       }
     }
  
