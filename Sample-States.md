@@ -30,3 +30,10 @@
         member_id: [5,9,15,20,23]
      },
     }
+    ui: {
+      loading: true or false
+    },
+    errors: {
+      login: ["Invalid username/password combination"],
+      Bill: ["Amount cannot be negative"],
+    }
