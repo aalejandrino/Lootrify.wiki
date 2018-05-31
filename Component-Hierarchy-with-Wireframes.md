@@ -13,6 +13,7 @@
   * Demo log in button at the bottom for users to experience the app without the need to sign up.
 ![](https://s6.postimg.cc/dqjajjo69/Lootrify_Login.jpg)
 ![](https://s6.postimg.cc/h4wvlyws1/Lootrify_Login2.jpg)
+![](https://s6.postimg.cc/x0zhu96up/Lootrify_SIgn_Up.jpg)
 
 
 ## NavBar (logged in) - 
