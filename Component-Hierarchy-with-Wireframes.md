@@ -24,3 +24,4 @@
   * User name on top right
     * clicking this will open a dropdown menu (your account, create a group, calculators, log out)
 
+![](https://s6.postimg.cc/elf0x8xzl/Lootrify_Dashboard.jpg)
