@@ -5,7 +5,8 @@
 | id           | integer        | null false, primary key |
 | username     | string         | null false, indexed |
 | email        | string         | null false, indexed, unique |
-| img_url      | string         | null false          |
+| img_url      | string         | null false |
+| friend_id    | integer        |            |
 | password_digest | string      | null false |
 | session_token | string        | null false, indexed, unique |
 | created_at	| datetime	| null false |
