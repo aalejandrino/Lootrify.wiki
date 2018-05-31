@@ -50,3 +50,4 @@
 | id           | integer        | null false, primary key |
 | bill_id      | integer        | null false |
 | author_id    | integer        | null false |
+| body         | text           | null false |
