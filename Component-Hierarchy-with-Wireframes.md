@@ -25,3 +25,4 @@
     * clicking this will open a dropdown menu (your account, create a group, calculators, log out)
 
 ![](https://s6.postimg.cc/elf0x8xzl/Lootrify_Dashboard.jpg)
+![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
