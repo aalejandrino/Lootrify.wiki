@@ -1,8 +1,7 @@
 
-/login <br>
-/signup <br>
-/demo <br>
-/sample snapshots on homepage <br>
+<code>/login</code> <br>
+<code>/signup</code> <br>
+<code>/demo</code> <br>
 
 ## API Endpoints <br>
 ### users <br>
