@@ -25,7 +25,10 @@
     * clicking this will open a dropdown menu (your account, create a group, calculators, log out)
 
 ![](https://s6.postimg.cc/elf0x8xzl/Lootrify_Dashboard.jpg)
-
 * Clicking on a left sidebar element will highlight it and update the center of the page accordingly.
 
 ![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
+
+
+* A new form shows up when clicking on "add friends"
+![](https://s6.postimg.cc/wmbnhs2wx/Lootrify_Find_Friends.jpg)
