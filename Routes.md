@@ -6,7 +6,7 @@
 
 ## API Endpoints <br>
 ### users <br>
-* GET /api/users - returns the user information of created groups and for user search <br>
+* GET <code>/api/users</code> - returns the user information of created groups and for user search <br>
 * POST /api/users - sign up and create a new account <br>
 
 ### session <br>
