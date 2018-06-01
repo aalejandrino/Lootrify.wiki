@@ -1,3 +1,4 @@
+```javascript
 /login <br>
 /signup <br>
 /demo <br>
@@ -32,3 +33,4 @@ GET /api/bills/:bill_id/comments - returns relevant comments of bill <br>
 GET /api/bills/:bill_id/comments/:id - returns a comment searched by id of bill <br>
 POST /api/bills/:bill_id/comments - creates a comment under a bill <br>
 DELETE /api/bills/:bill_id/comments/:id - deletes a comment under a bill <br>
+```
