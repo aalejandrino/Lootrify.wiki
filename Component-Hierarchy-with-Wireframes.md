@@ -30,5 +30,5 @@
 ![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
 
 
-* A new form shows up when clicking on "add friends"
+* A new form shows up when clicking on "Friends (+)"
 ![](https://s6.postimg.cc/wmbnhs2wx/Lootrify_Find_Friends.jpg)
