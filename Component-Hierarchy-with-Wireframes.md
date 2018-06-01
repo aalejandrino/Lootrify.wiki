@@ -29,6 +29,8 @@
 ![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
 
 
-
 * A new form shows up when clicking on "Friends (+)"
 ![](https://s6.postimg.cc/wmbnhs2wx/Lootrify_Find_Friends.jpg)
+
+* A new group page shows up when clicking "Group (+)"
+![](https://s6.postimg.cc/s2zew4fup/Lootrify_Add_Group.jpg)
