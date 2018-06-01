@@ -6,30 +6,30 @@
 
 ## API Endpoints <br>
 ### users <br>
-* GET <code>/api/users</code> - returns the user information of created groups and for user search <br>
-* POST /api/users - sign up and create a new account <br>
+* <code>GET /api/users</code> - returns the user information of created groups and for user search <br>
+* <code>POST /api/users</code> - sign up and create a new account <br>
 
 ### session <br>
-* POST /api/session - log in <br>
-* DELETE /api/session - log out <br>
+* <code>POST /api/session</code> - log in <br>
+* <code>DELETE /api/session</code> - log out <br>
 
 ### groups <br>
-* GET /api/groups - returns relevant groups <br>
-* GET /api/groups/:id - returns a group searched by id <br>
-* POST /api/groups - creates a group <br>
-* PATCH /api/groups/:id - edits a group <br>
-* DELETE /api/groups/:id - delete a group <br>
+* <code>GET /api/groups</code> - returns relevant groups <br>
+* <code>GET /api/groups/:id</code> - returns a group searched by id <br>
+* <code>POST /api/groups</code> - creates a group <br>
+* <code>PATCH /api/groups/:id</code> - edits a group <br>
+* <code>DELETE /api/groups/:id</code> - delete a group <br>
 
 
 ### bills <br>
-* GET /api/bills - returns relevant bills <br>
-* GET /api/bills/:id - returns a bill searched by id <br>
-* POST /api/bills - creates a bill <br>
-* PATCH /api/bills/:id - edits a bill <br>
-* DELETE /api/bills/:id - delete a bill <br>
+* <code>GET /api/bills</code> - returns relevant bills <br>
+* <code>GET /api/bills/:id</code> - returns a bill searched by id <br>
+* <code>POST /api/bills</code> - creates a bill <br>
+* <code>PATCH /api/bills/:id</code> - edits a bill <br>
+* <code>DELETE /api/bills/:id</code> - delete a bill <br>
 
 ### comments (nested in bills) <br>
-* GET /api/bills/:bill_id/comments - returns relevant comments of bill <br>
-* GET /api/bills/:bill_id/comments/:id - returns a comment searched by id of bill <br>
-* POST /api/bills/:bill_id/comments - creates a comment under a bill <br>
-* DELETE /api/bills/:bill_id/comments/:id - deletes a comment under a bill <br>
+* <code>GET /api/bills/:bill_id/comments</code> - returns relevant comments of bill <br>
+* <code>GET /api/bills/:bill_id/comments/:id</code> - returns a comment searched by id of bill <br>
+* <code>POST /api/bills/:bill_id/comments</code> - creates a comment under a bill <br>
+* <code>DELETE /api/bills/:bill_id/comments/:id</code> - deletes a comment under a bill <br>
