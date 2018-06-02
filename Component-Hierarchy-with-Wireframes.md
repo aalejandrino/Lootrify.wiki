@@ -28,8 +28,10 @@
 * Clicking on a left sidebar element will highlight it and update the center of the page accordingly.
 ![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
 
-# Friending:
+### Friending:
 * A new form shows up when clicking on "Friends (+)"
 ![](https://s6.postimg.cc/wmbnhs2wx/Lootrify_Find_Friends.jpg)
+
+### Creating New Groups:
 * A new group page shows up
 ![](https://s6.postimg.cc/s2zew4fup/Lootrify_Add_Group.jpg)
