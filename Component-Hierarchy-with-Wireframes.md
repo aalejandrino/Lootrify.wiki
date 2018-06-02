@@ -27,11 +27,6 @@
 ![](https://s6.postimg.cc/elf0x8xzl/Lootrify_Dashboard.jpg)
 * Clicking on a left sidebar element will highlight it and update the center of the page accordingly.
 
-### Transaction and Action History:
-* Clicking on "Recent Activities" show your all your recent actions (including transactions, adding a friend, creating a group, creating a bill)
-* Clicking on a specific friend on the left will show your your transaction history with that person only.
-![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
-
 ### Friending:
 * A new form shows up when clicking on "Friends (+)"
 ![](https://s6.postimg.cc/wmbnhs2wx/Lootrify_Find_Friends.jpg)
@@ -43,3 +38,8 @@
 ### Creating a Bill:
 * Clicking on the "Add Bill" button opens up forms:
 ![](https://s6.postimg.cc/qy17w50ap/Lootrify_Add_Bill.jpg)
+
+### Transaction and Action History:
+* Clicking on "Recent Activities" show your all your recent actions (including transactions, adding a friend, creating a group, creating a bill)
+* Clicking on a specific friend on the left will show your your transaction history with that person only.
+![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
