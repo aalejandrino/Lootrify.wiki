@@ -35,3 +35,7 @@
 ### Creating New Groups:
 * A new group page shows up
 ![](https://s6.postimg.cc/s2zew4fup/Lootrify_Add_Group.jpg)
+
+### Creating a Bill:
+* Clicking on the "Add Bill" button opens up forms:
+![](https://s6.postimg.cc/qy17w50ap/Lootrify_Add_Bill.jpg)
