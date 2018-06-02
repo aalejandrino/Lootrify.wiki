@@ -41,5 +41,6 @@
 
 ### Transaction and Action History:
 * Clicking on "Recent Activities" show your all your recent actions (including transactions, adding a friend, creating a group, creating a bill)
-* Clicking on a specific friend on the left will show your your transaction history with that person only.
+* Clicking on a specific friend on the left will show your your transaction history with that person.
 ![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
+![](https://s6.postimg.cc/h0q73das1/Lootrify_Friend_Status.jpg)
