@@ -44,3 +44,7 @@
 * Clicking on a specific friend on the left will show your your transaction history with that person.
 ![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
 ![](https://s6.postimg.cc/h0q73das1/Lootrify_Friend_Status.jpg)
+
+### Transaction Detail and Comments
+* Clicking on a specific transaction will show more detail as well as member comments.
+![](https://s6.postimg.cc/504r2hqgx/Lootrify_Transaction_Status.jpg)
