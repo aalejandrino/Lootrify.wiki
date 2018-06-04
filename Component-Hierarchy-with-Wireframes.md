@@ -10,9 +10,9 @@ https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes
 <br>
 [Creating a Bill](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-a-bill)
 <br>
-[Transaction and Action History]()
+[Transaction and Action History](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#transaction-and-action-history)
 <br>
-[Transaction Detail and Comments]()
+[Transaction Detail and Comments](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#transaction-detail-and-comments)
 
 ## Component Hierarchy
 
