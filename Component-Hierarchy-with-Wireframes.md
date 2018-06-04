@@ -1,5 +1,5 @@
 ## Contents
-![Navigation Bar (logged out)](
+[Navigation Bar (logged out)](
 https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-out)
 
 ## Component Hierarchy
