@@ -43,3 +43,20 @@
       login: ["Invalid username/password combination"],
       Bill: ["Amount cannot be negative"],
     }
+
+    bills: {
+      1: {
+        title: "Breakfast the Cat's Birthday Bonanza",
+        creator_id: 2,
+        member_id: [1, 3, 5, 9],
+        amount_owed: 500,
+        split_type: "even"
+      },
+      2: {
+        title: "Lake Tahoe Winter Trip",
+        creator_id: 3,
+        member_id: [5, 7, 10, 11],
+        amount_owed: 800,
+        split_type: "percentages"
+      },
+    }
