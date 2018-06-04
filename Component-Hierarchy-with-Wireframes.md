@@ -1,7 +1,8 @@
 ## Contents
 [Navigation Bar (logged out)](
 https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-out)
-
+[Navigation Bar (logged in)](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-in--)
+[]()
 ## Component Hierarchy
 
 * Root
