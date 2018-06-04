@@ -8,10 +8,11 @@ https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes
 <br>
 [Creating New Groups](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-new-groups)
 <br>
-[]()
+[Creating a Bill](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-a-bill)
 <br>
-[]()
+[Transaction and Action History]()
 <br>
+[Transaction Detail and Comments]()
 
 ## Component Hierarchy
 
