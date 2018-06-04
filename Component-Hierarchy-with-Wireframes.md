@@ -13,6 +13,8 @@ https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes
 [Transaction and Action History](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#transaction-and-action-history) (MVP)
 <br> 
 [Transaction Detail and Comments](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#transaction-detail-and-comments) (MVP)
+<br>
+Fake Checkout? (MVP bonus)
 
 ## Component Hierarchy
 
