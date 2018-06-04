@@ -6,6 +6,10 @@ https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes
 <br>
 [Friending](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#friending)
 <br>
+[Creating New Groups](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-new-groups)
+<br>
+[]()
+<br>
 []()
 <br>
 
