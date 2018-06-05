@@ -18,10 +18,10 @@
 ## Component Hierarchy
 
 * Root
-  * <Data>App</Data>
-    * NavBar
-    * MainPage
-    * Footer
+  * <code>App</code>
+    * <code>NavBar</code>
+    * <code>MainPage</code>
+    * <code>Footer</code>
 
 ## NavBar (Logged Out)
 * Components:
