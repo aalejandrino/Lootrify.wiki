@@ -65,7 +65,12 @@
 
 | Column Name  | Data Type      | Details       |
 | :---         |     :---:      | :---          |
-| id           | integer        | null false, primary key |
-| bill_id      | integer        | null false |
-| author_id    | integer        | null false |
-| body         | text           | null false |
+| `id`         | integer        | null false, primary key |
+| `bill_id`    | integer        | null false, foreign key |
+| `author_id`  | integer        | null false, foreign key |
+| `body`       | text           | null false |
+| `created_at` | datetime	| null false |
+| `updated_at` | datetime	| null false |
+
+* `bill_id` references bills
+* `author_id` references the `user` that created the `bill`
