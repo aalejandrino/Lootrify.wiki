@@ -1,18 +1,18 @@
 ## Contents
 * [Navigation Bar (logged out)](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-out)
 <br>
-* [Navigation Bar (logged in)](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-in--)
+[Navigation Bar (logged in)](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-in--)
 <br>
-* [Friending](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#friending) (MVP)
+[Friending](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#friending) (MVP)
 <br>
-* [Creating New Groups](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-new-groups) (MVP bonus)
+[Creating New Groups](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-new-groups) (MVP bonus)
 <br>
-* [Creating a Bill](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-a-bill) (MVP)
+[Creating a Bill](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-a-bill) (MVP)
 <br>
-* [Transaction and Action History](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#transaction-and-action-history) (MVP)
+[Transaction and Action History](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#transaction-and-action-history) (MVP)
 <br> 
-* [Transaction Detail and Comments](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#transaction-detail-and-comments) (MVP)
-<br>
+*[Transaction Detail and Comments](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#transaction-detail-and-comments) (MVP)
+<r>
 * Fake Checkout? (MVP bonus)
 
 ## Component Hierarchy
