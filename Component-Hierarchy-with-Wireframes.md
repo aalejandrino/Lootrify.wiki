@@ -67,6 +67,6 @@
 
 ### Transaction Detail and Comments
 * Clicking on a <code>specific transaction</code> will <code>show more detail as well as member comments</code>.
-<data>BillShowContainer</data> + <data>BillShow</data> nested in <data>friend transaction show pages</data>
-Routes: <data>/#/bills/:id</data> + <data>/#/bills/:bill_id/comments</data>
+<code>BillShowContainer</code> + <code>BillShow</code> nested in <code>friend transaction show pages</code>
+Routes: <code>/#/bills/:id</code> + <code>/#/bills/:bill_id/comments</code>
 ![](https://s6.postimg.cc/504r2hqgx/Lootrify_Transaction_Status.jpg)
