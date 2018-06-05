@@ -10,7 +10,7 @@
 
 ## Component Hierarchy
 
-* Root
+* <code>Root</code>
   * <code>App</code>
     * <code>NavBar</code>
     * <code>MainPage</code>
