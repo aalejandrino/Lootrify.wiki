@@ -1,25 +1,24 @@
 ## Contents
-* [Navigation Bar (logged out)](
-* https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-out)
-* <br>
+* [Navigation Bar (logged out)](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-out)
+<br>
 * [Navigation Bar (logged in)](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-in--)
-* <br>
+<br>
 * [Friending](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#friending) (MVP)
-* <br>
+<br>
 * [Creating New Groups](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-new-groups) (MVP bonus)
-* <br>
+<br>
 * [Creating a Bill](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-a-bill) (MVP)
-* <br>
+<br>
 * [Transaction and Action History](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#transaction-and-action-history) (MVP)
-* <br> 
+<br> 
 * [Transaction Detail and Comments](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#transaction-detail-and-comments) (MVP)
-* <br>
+<br>
 * Fake Checkout? (MVP bonus)
 
 ## Component Hierarchy
 
 * Root
-  * <data>App</data>
+  * <Data>App</Data>
     * NavBar
     * MainPage
     * Footer
