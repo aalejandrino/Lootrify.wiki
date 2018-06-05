@@ -1,6 +1,6 @@
 Welcome to the Lootrify wiki!
 
-Lootrify Live (Coming Soon!)
+[Lootrify Live](https://github.com/AdoboFrenzy/Lootrify/wiki)
 
 * [Component Hierarchy with Wireframes](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes)<br>
 * [Database Schema](https://github.com/AdoboFrenzy/Lootrify/wiki/Database-Schema)<br>
