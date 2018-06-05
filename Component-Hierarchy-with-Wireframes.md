@@ -1,8 +1,12 @@
 ## Contents
 * [Navigation Bar (logged out)](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-out)
+
 <br>
+
 [Navigation Bar (logged in)](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#navbar-logged-in)
+
 <br>
+
 [Friending](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#friending) (MVP)
 <br>
 [Creating New Groups](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes#creating-new-groups) (MVP bonus)
