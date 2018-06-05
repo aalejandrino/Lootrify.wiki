@@ -45,7 +45,6 @@
 
 * `creator_id` references users
 * `num_members` references the number of `members` associated with a bill through `bill memberships`
-* index on `id`
 * index on `title`
 
 ## `bill memberships`
