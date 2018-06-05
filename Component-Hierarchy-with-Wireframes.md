@@ -28,33 +28,33 @@
 
 ## NavBar (logged in) - 
 * Components:
-  * Logo and Application Name on top left (clicking this will take user back to user dashboard)
-  * Left sidebar
-    * shows dashboard and recent activities buttons, all expenses, groups, friends.
-  * User name on top right
-    * clicking this will open a dropdown menu (your account, create a group, calculators, log out)
+  * <code>Logo and Application Name</code> on top left (clicking this will take user back to user dashboard)
+  * <code>Left sidebar</code>
+    * shows <code>dashboard and recent activities buttons, all expenses, groups, friends</code>.
+  * <code>User name</code> on top right
+    * clicking this will open a <code>dropdown menu (your account, create a group, calculators, log out)</code>
 
 ![](https://s6.postimg.cc/elf0x8xzl/Lootrify_Dashboard.jpg)
-* Clicking on a left sidebar element will highlight it and update the center of the page accordingly.
+* Clicking on a <code>left sidebar element</code> will highlight it and <code>update the center of the page accordingly</code>.
 
 ### Friending:
-* A new form shows up when clicking on "Friends (+)"
+* A new form shows up when clicking on <code>"Friends (+)"</code>
 ![](https://s6.postimg.cc/wmbnhs2wx/Lootrify_Find_Friends.jpg)
 
 ### Creating New Groups:
-* A new group page shows up
+* A <code>new group page</code> shows up
 ![](https://s6.postimg.cc/s2zew4fup/Lootrify_Add_Group.jpg)
 
 ### Creating a Bill:
-* Clicking on the "Add Bill" button opens up forms:
+* Clicking on the <code>"Add Bill"</code> button opens up forms:
 ![](https://s6.postimg.cc/qy17w50ap/Lootrify_Add_Bill.jpg)
 
 ### Transaction and Action History:
-* Clicking on "Recent Activities" show your all your recent actions (including transactions, adding a friend, creating a group, creating a bill)
-* Clicking on a specific friend on the left will show your your transaction history with that person.
+* Clicking on <code>"Recent Activities"</code> show your all your <code>recent actions (including transactions, adding a friend, creating a group, creating a bill)</code>
+* Clicking on a <code>specific friend</code> on the left will show your your <code>transaction history</code> with that person.
 ![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
 ![](https://s6.postimg.cc/h0q73das1/Lootrify_Friend_Status.jpg)
 
 ### Transaction Detail and Comments
-* Clicking on a specific transaction will show more detail as well as member comments.
+* Clicking on a <code>specific transaction</code> will <code>show more detail as well as member comments</code>.
 ![](https://s6.postimg.cc/504r2hqgx/Lootrify_Transaction_Status.jpg)
