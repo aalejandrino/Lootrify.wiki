@@ -1,12 +1,12 @@
 ## MVP List
 Lootrify, a [SplitWise](https://secure.splitwise.com/) clone, is a web application that allows users to create a bill, keep a detailed record of the transaction, and split it among coworkers, friends, and family.
 
-* Friending
-* Bills
-* Transaction History
-* Comments
-* Bonus: Groups
-* Bonus: Fake “checkout”
+Friending
+Bills
+Transaction History
+Comments
+Bonus: Groups
+Bonus: Fake “checkout”
 
 ### 1. Hosting on Heroku (06/06/2018)
 ### 2. New account creation, login, and guest/demo login (06/07/2018, 2 days)
@@ -16,12 +16,12 @@ Lootrify, a [SplitWise](https://secure.splitwise.com/) clone, is a web applicati
 ### 3. Bills (06/09/2018, 2 days)
 * Logged in users can create bills
 * Users can click on a specific friend and and view bills they are involved in
-* Logged in users can edit existing bills
+* Logged in users can edit and delete existing bills
 ### 4. Comments (06/11/2018, 1 day)
 * Logged in users can add comments to bills they are involved in
 * Comments can be deleted by the bill creator or comment author.
 ### 5. Friends (06/12/2018, 1 day)
-* Logged in users can find friends by searching their name and e-mail address.
+* Logged in users can find/add friends by searching their name and e-mail address.
 ### 6. Dashboard and Profile (06/13/2018, 1 day)
 * Users have a private dashboard of their transaction and activities history
 * Users have a public profile with their own settings
