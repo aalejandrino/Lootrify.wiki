@@ -1,4 +1,4 @@
-### SplitWise
+## SplitWise
 1. Friending
 2. Bills
 3. Transaction History
