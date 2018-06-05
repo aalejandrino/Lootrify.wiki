@@ -21,6 +21,9 @@
   * <code>Logo and Application Name</code> on top left (clicking this will take user back to login page)
   * <code>Sign in and Sign Up buttons</code> on top right
   * <code>Demo log in</code> button at the bottom for users to experience the app without the need to sign up.
+* <data>SessionFormContainer</data> + <data>SessionForm</data>
+  * Route: <data>Popout Login Form</data> and <data>/#/signup</data>
+  * State: <data>errors.login</data>
 ![](https://s6.postimg.cc/dqjajjo69/Lootrify_Login.jpg)
 ![](https://s6.postimg.cc/h4wvlyws1/Lootrify_Login2.jpg)
 ![](https://s6.postimg.cc/x0zhu96up/Lootrify_SIgn_Up.jpg)
@@ -64,4 +67,6 @@
 
 ### Transaction Detail and Comments
 * Clicking on a <code>specific transaction</code> will <code>show more detail as well as member comments</code>.
+<data>BillShowContainer</data> + <data>BillShow</data> nested in <data>friend transaction show pages</data>
+Routes: <data>/#/bills/:id</data> + <data>/#/bills/:bill_id/comments</data>
 ![](https://s6.postimg.cc/504r2hqgx/Lootrify_Transaction_Status.jpg)
