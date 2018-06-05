@@ -52,6 +52,13 @@
 ### Transaction and Action History:
 * Clicking on <code>"Recent Activities"</code> show your all your <code>recent actions (including transactions, adding a friend, creating a group, creating a bill)</code>
 * Clicking on a <code>specific friend</code> on the left will show your your <code>transaction history</code> with that person.
+
+<code>FriendIndexContainer</code> + <code>Friend</code>
+Route: <code>/#/friends/:friend_id</code>
+State: <code>ui</code>
+Components:
+<code>FriendIndexItem</code>
+
 ![](https://s6.postimg.cc/z5juvuo29/Lootrify_Activities.jpg)
 ![](https://s6.postimg.cc/h0q73das1/Lootrify_Friend_Status.jpg)
 
