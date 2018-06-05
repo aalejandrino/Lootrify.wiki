@@ -53,6 +53,32 @@
         amount_owed: 800,
         split_type: "percentages"
       },
+    },
+    bill_memberships: {
+      1: {
+        member_id: 1,
+        bill_id: 1
+      },
+      2: {
+        member_id: 3,
+        bill_id: 1
+      },
+      3: {
+        member_id: 1,
+        bill_id: 5
+      },
+    },
+    comments: {
+      1: {
+        bill_id: 2,
+        author_id: 1,
+        body: "thank you for the $50. meow!"
+      },
+      2: {
+        bill_id: 3,
+        author_id: 5,
+        body: "here is the $50 is owed you. woof!"
+      }
     }
   },
 
@@ -66,4 +92,3 @@
   session: { currentUserId: 26}
 }
 ```
-
