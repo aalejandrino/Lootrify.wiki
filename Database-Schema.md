@@ -12,8 +12,21 @@
 | `created_at`	| datetime	| null false |
 | `updated_at`	| datetime	| null false |
 
-* index on username, unique: true
-* index on session_token, unique: true
+* index on `username, unique: true`
+* index on `session_token, unique: true`
+
+## `friends`
+
+| Column Name  | Data Type      | Details    |
+| :---         |     :---:      | :---       |
+| `user_id`    | integer        | null false |
+| `friend_id   | integer        | null false |
+| `created_at` | datetime	| null false |
+| `updated_at` | datetime	| null false |
+
+* both `user_id` and `friend_id` reference users
+* index on `user_id`
+
 
 ## `bills`
 
@@ -26,6 +39,11 @@
 | `total_bill` | integer        | null false |
 | `split_price`| integer        | null false |
 | `date`       | date           | null false |
+
+## `bill memberships`
+
+| Column Name  | Data Type      | Details       |
+| :---         |     :---:      | :---          |
 
 ## comments
 
