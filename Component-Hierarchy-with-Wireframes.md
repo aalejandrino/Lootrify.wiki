@@ -50,6 +50,7 @@
 
 ### Creating a Bill:
 * Clicking on the <code>"Add Bill"</code> button opens up forms:
+  * Route: <code>POST /api/bills</code>
 ![](https://s6.postimg.cc/qy17w50ap/Lootrify_Add_Bill.jpg)
 
 ### Transaction and Action History:
