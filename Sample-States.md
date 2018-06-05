@@ -54,7 +54,7 @@
         split_type: "percentages"
       },
     },
-    bill_memberships: {
+    billMemberships: {
       1: {
         member_id: 1,
         bill_id: 1
