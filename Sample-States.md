@@ -1,3 +1,6 @@
+```JS
+{
+  entities: {
     users: {
       1: {
         id: 1,
@@ -20,8 +23,7 @@
         phone: (777) 777-7777,
         imgUrl: "https://parkplace.jpg"
       }
-    }
- 
+    },
     groups: {
       1: {
         id: 1,
@@ -35,15 +37,7 @@
         creator_id: 1,
         member_id: [5,9,15,20,23]
      },
-    }
-    ui: {
-      loading: true or false
     },
-    errors: {
-      login: ["Invalid username/password combination"],
-      Bill: ["Amount cannot be negative"],
-    }
-
     bills: {
       1: {
         title: "Breakfast the Cat's Birthday Bonanza",
@@ -60,3 +54,16 @@
         split_type: "percentages"
       },
     }
+  },
+
+  ui: {
+    loading: true or false
+  },
+  errors: {
+    login: ["Invalid username/password combination"],
+    Bill: ["Amount cannot be negative"],
+  },
+  session: { currentUserId: 26}
+}
+```
+
