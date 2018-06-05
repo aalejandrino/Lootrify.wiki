@@ -1,4 +1,5 @@
 Welcome to the Lootrify wiki!
+
 Lootrify Live (Coming Soon!)
 
 * [Component Hierarchy with Wireframes](https://github.com/AdoboFrenzy/Lootrify/wiki/Component-Hierarchy-with-Wireframes)<br>
