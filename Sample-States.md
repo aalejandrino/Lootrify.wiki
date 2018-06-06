@@ -24,20 +24,6 @@
         imgUrl: "https://parkplace.jpg"
       }
     },
-    groups: {
-      1: {
-        id: 1,
-        name: "Three Stooges",
-        creator_id: 3,
-        member_id: [1,2,3]
-      },
-      2: {
-        id: 2,
-        name: "The Avengers",
-        creator_id: 1,
-        member_id: [5,9,15,20,23]
-     },
-    },
     bills: {
       1: {
         title: "Breakfast the Cat's Birthday Bonanza",
