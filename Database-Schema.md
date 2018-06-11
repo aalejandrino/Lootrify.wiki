@@ -36,9 +36,9 @@
 | `id`         | integer        | null false, primary key |
 | `title`      | string         | null false |
 | `creator_id` | integer        | null false, indexed, foreign key |
-| `num_members`| integer        | null false |
+| `num_members`| integer        |  |
 | `total_bill` | integer        | null false |
-| `split_price`| integer        | null false |
+| `split_price`| integer        |  |
 | `date`       | date           | null false |
 | `created_at` | datetime	| null false |
 | `updated_at` | datetime	| null false |
