@@ -1,4 +1,6 @@
-Welcome to the Lootrify wiki!
+Full Stack Project
+April 16, 2016 - App Academy Cohort
+### Welcome to the Lootrify wiki!
 
 [Lootrify Live](https://lootrify.herokuapp.com/)
 
@@ -8,5 +10,3 @@ Welcome to the Lootrify wiki!
 * [Routes](https://github.com/AdoboFrenzy/Lootrify/wiki/Routes)<br>
 * [Sample State](https://github.com/AdoboFrenzy/Lootrify/wiki/Sample-States)<br>
 
-Full Stack Project
-April 16, 2016 - App Academy Cohort
