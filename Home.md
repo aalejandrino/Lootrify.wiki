@@ -7,3 +7,6 @@ Welcome to the Lootrify wiki!
 * [MVP List](https://github.com/AdoboFrenzy/Lootrify/wiki/MVP-List)<br>
 * [Routes](https://github.com/AdoboFrenzy/Lootrify/wiki/Routes)<br>
 * [Sample State](https://github.com/AdoboFrenzy/Lootrify/wiki/Sample-States)<br>
+
+Full Stack Project
+April 16, 2016 - App Academy Cohort
