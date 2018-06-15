@@ -1,6 +1,6 @@
+### Welcome to the Lootrify wiki!
 Full Stack Project
 April 16, 2016 - App Academy Cohort
-### Welcome to the Lootrify wiki!
 
 [Lootrify Live](https://lootrify.herokuapp.com/)
 
